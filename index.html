@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Aidos — Data Analyst portfolio. Selected projects in Python, data analysis, visualization and research.">
+  <title>Aidos | Data Analyst Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--panel2:#152238;--text:#eef4ff;--muted:#9eacc2;--line:rgba(180,200,230,.14);--accent:#7dd3fc;--accent2:#a7f3d0;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(34,101,132,.22),transparent 38%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-family:"Space Grotesk";font-weight:700;font-size:20px;letter-spacing:-.5px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:28px;color:var(--muted);font-size:14px}.navlinks a:hover,.textlink:hover{color:var(--accent)}
+    .hero{padding:104px 0 86px;display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:center}.eyebrow{color:var(--accent2);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+    h1,h2,h3{font-family:"Space Grotesk";line-height:1.12;letter-spacing:-1.3px}h1{font-size:clamp(44px,6vw,72px);margin:18px 0 22px;max-width:720px}h1 em{font-style:normal;color:var(--accent)}
+    .lead{font-size:18px;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{padding:12px 18px;border-radius:10px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--accent);color:#07111d;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+    .hero-card{padding:26px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(125,211,252,.1),rgba(167,243,208,.04));box-shadow:0 24px 80px rgba(0,0,0,.2)}.monogram{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#07111d;font:700 26px "Space Grotesk";margin-bottom:26px}.hero-card p{color:var(--muted);margin:8px 0}.hero-card strong{font-family:"Space Grotesk";font-size:19px}
+    section{padding:68px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:30px}h2{font-size:clamp(30px,4vw,42px);margin:10px 0}.section-note{color:var(--muted);max-width:430px;font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel,.project{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}.panel p{color:var(--muted);margin:0}.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.chip{font-size:12px;color:#cfe5f8;border:1px solid rgba(125,211,252,.22);background:rgba(125,211,252,.07);padding:7px 11px;border-radius:999px}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{display:flex;flex-direction:column;min-height:310px;transition:.2s}.project:hover{transform:translateY(-4px);border-color:rgba(125,211,252,.4)}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.number{font:600 13px "Space Grotesk";color:var(--accent)}.tag{font-size:11px;color:var(--accent2);background:rgba(167,243,208,.08);padding:5px 9px;border-radius:999px}.project h3{font-size:22px;margin:0 0 12px}.project p{color:var(--muted);font-size:14px;margin:0 0 20px}.metric{font:600 25px "Space Grotesk";color:var(--accent);margin-top:auto}.metric-label{font-size:12px;color:var(--muted)}.project-link{display:inline-block;margin-top:18px;color:var(--accent);font-size:13px;font-weight:700}
+    .practice-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.practice{padding:20px;border:1px solid var(--line);border-radius:14px;background:rgba(17,28,46,.65)}.practice b{font-family:"Space Grotesk"}.practice p{color:var(--muted);font-size:13px;margin-bottom:0}
+    .contact{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:32px;border:1px solid rgba(125,211,252,.22);border-radius:18px;background:linear-gradient(110deg,rgba(125,211,252,.1),rgba(167,243,208,.04))}.contact h2{margin:8px 0}.contact p{color:var(--muted);margin:0}.contact-links{display:flex;gap:12px;flex-wrap:wrap}
+    footer{padding:28px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:12px}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;padding:72px 0}.hero-card{max-width:500px}.projects{grid-template-columns:1fr 1fr}.practice-list{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,var(--max))}.navlinks{gap:13px;font-size:12px}.navlinks a:nth-child(2){display:none}.hero{padding:58px 0}.about-grid,.projects,.practice-list{grid-template-columns:1fr}.section-head{display:block}.contact{display:block}.contact-links{margin-top:20px}footer{display:block}footer span{display:block;margin-top:6px}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav>
+      <a class="brand" href="#home">AIDOS<span>.</span></a>
+      <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#practice">Coursework</a><a href="#contact">Contact</a></div>
+    </nav>
+  </header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Software Engineering Student · SDU University</div>
+        <h1>Turning data into <em>clear decisions.</em></h1>
+        <p class="lead">I’m Aidos, an aspiring Data Analyst interested in exploring datasets, finding patterns, and communicating insights through Python, statistics, and visualizations.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="https://github.com/dossob" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
+      </div>
+      <aside class="hero-card">
+        <div class="monogram">A.</div>
+        <strong>Data Analyst Portfolio</strong>
+        <p>Selected academic projects, practical exercises, and data research.</p>
+        <p>Focus areas: data cleaning · exploratory analysis · visualization · basic predictive modeling</p>
+      </aside>
+    </div>
+
+    <section id="about"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">01 / About</div><h2>A little about me</h2></div><p class="section-note">Building a strong foundation in analytical thinking and practical data work.</p></div>
+      <div class="about-grid">
+        <div class="panel"><p>I study Software Engineering at SDU University and am developing my skills in data analysis. I enjoy working with real datasets, asking useful questions, and presenting results in a clear, structured way. My current portfolio combines coursework with independent analysis.</p></div>
+        <div class="panel"><b>Tools & technologies</b><div class="skills"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">Jupyter Notebook</span><span class="chip">SQL / SQLite</span><span class="chip">Data Visualization</span><span class="chip">Exploratory Data Analysis</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">02 / Selected work</div><h2>Featured projects</h2></div><p class="section-note">A selection of data analysis work, from dataset exploration to communicating research findings.</p></div>
+      <div class="projects">
+        <article class="project"><div class="project-top"><span class="number">PROJECT 01</span><span class="tag">Data analysis</span></div><h3>TMDB Movie Data Analysis</h3><p>Explored movie budgets, revenues, and relationships in the TMDB dataset. Cleaned and joined data, then used descriptive statistics and visualizations to investigate patterns.</p><div class="metric">0.705</div><div class="metric-label">Pearson correlation in the analyzed subset</div><a class="project-link" href="https://github.com/dossob/inf304-data-portfolio/blob/main/assignment3.ipynb" target="_blank" rel="noreferrer">View notebook ↗</a></article>
+        <article class="project"><div class="project-top"><span class="number">PROJECT 02</span><span class="tag">Predictive modeling</span></div><h3>Bike Rental Analysis</h3><p>Analyzed daily bike rental patterns and weather-related variables. Compared model predictions with observed rental demand on a held-out test set.</p><div class="metric">781</div><div class="metric-label">Random Forest MAE · rentals per day</div><a class="project-link" href="https://github.com/dossob/inf304-data-portfolio/blob/main/assignment4.ipynb" target="_blank" rel="noreferrer">View notebook ↗</a></article>
+        <article class="project"><div class="project-top"><span class="number">PROJECT 03</span><span class="tag">Research</span></div><h3>What Goes Viral on Telegram?</h3><p>Studied Telegram post engagement, comparing message length and 48-hour views across channels. Prepared group-level comparisons and multiple visualizations.</p><div class="metric">743</div><div class="metric-label">Posts in the collected dataset</div><a class="project-link" href="https://github.com/mazhenovnurzhan1606-code/inf304-e4-telegram/blob/main/drafts/aidos_analysis.ipynb" target="_blank" rel="noreferrer">View analysis ↗</a></article>
+      </div>
+    </div></section>
+
+    <section id="practice"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">03 / Learning by doing</div><h2>Coursework & practice</h2></div><p class="section-note">Practical exercises that helped me build confidence with data tools and workflows.</p></div>
+      <div class="practice-list">
+        <div class="practice"><b>NumPy fundamentals</b><p>Worked with 4×4 matrices, array operations, and row- and column-wise statistics.</p></div>
+        <div class="practice"><b>Working with data sources</b><p>Practiced Pandas, SQLite, financial data retrieval, and collecting structured web data.</p></div>
+        <div class="practice"><b>Time-series exploration</b><p>Explored historical USD/KZT observations and identified notable changes in the series.</p></div>
+      </div>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <div class="contact"><div><div class="eyebrow">04 / Contact</div><h2>Let’s connect.</h2><p>Open to learning opportunities, collaboration, and feedback on my work.</p></div><div class="contact-links"><a class="btn primary" href="https://github.com/dossob" target="_blank" rel="noreferrer">GitHub ↗</a><a class="btn" href="https://www.linkedin.com/in/aidos-balgyn/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div>
+    </div></section>
+  </main>
+  <footer class="wrap"><span>© 2026 Aidos · Data Analyst Portfolio</span><span>Built with HTML & CSS · Hosted on GitHub Pages</span></footer>
+</body>
+</html>
